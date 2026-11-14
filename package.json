@@ -11,7 +11,7 @@
     "bindings",
     "gyp"
   ],
-  "version": "1.2.3",
+  "version": "1.2.4",
   "installVersion": 11,
   "author": "flun <open@flun.top>",
   "bin": {
