@@ -56,17 +56,17 @@
   "engines": {
     "node": ">=22.12.0"
   },
-  "homepage": "https://github.com/OpenFlun/nodejs-mobile-gyp#readme",
+  "homepage": "https://github.com/AtFlun/nodejs-mobile-gyp#readme",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/OpenFlun/nodejs-mobile-gyp.git"
+    "url": "git+https://github.com/AtFlun/nodejs-mobile-gyp.git"
   },
   "gitee": {
     "type": "git",
-    "url": "https://gitee.com/OpenFlun/nodejs-mobile-gyp.git"
+    "url": "https://gitee.com/AtFlun/nodejs-mobile-gyp.git"
   },
   "bugs": {
-    "url": "https://github.com/OpenFlun/nodejs-mobile-gyp/issues"
+    "url": "https://github.com/AtFlun/nodejs-mobile-gyp/issues"
   },
   "license": "ISC",
   "type": "module",

@@ -6,7 +6,7 @@
 
 用于为 nodejs-mobile 环境编译 C/C++ 原生模块,支持 Android 与 iOS 的交叉编译;
 适用于官方 [nodejs-mobile](https://github.com/nodejs-mobile/nodejs-mobile) 及兼容的社区发行版
-(如 [OpenFlun/nodejs-mobile](https://github.com/OpenFlun/nodejs-mobile));
+(如 [AtFlun/nodejs-mobile](https://github.com/AtFlun/nodejs-mobile));
 
 宿主平台支持 **Windows** / **macOS** / **Linux**,各平台所需的环境与工具见 [安装前准备](#安装前准备);
 
@@ -16,8 +16,8 @@
 本包是 [`nodejs-mobile-gyp`](https://github.com/nodejs-mobile/nodejs-mobile-gyp) 的 flun fork,后者又基于上游
 [`node-gyp`](https://github.com/nodejs/node-gyp);
 
-- GitHub:https://github.com/OpenFlun/nodejs-mobile-gyp
-- gitee: https://gitee.com/OpenFlun/nodejs-mobile-gyp
+- GitHub:https://github.com/AtFlun/nodejs-mobile-gyp
+- gitee: https://gitee.com/AtFlun/nodejs-mobile-gyp
 - npm:https://www.npmjs.com/package/@flun/nodejs-mobile-gyp
 
 ### 与原版的差异
@@ -411,9 +411,9 @@ ISC
 
 ## 贡献
 
-- 源码:[GitHub](https://github.com/OpenFlun/nodejs-mobile-gyp)
-- 中国镜像:[gitee](https://gitee.com/OpenFlun/nodejs-mobile-gyp)
-- 问题反馈:[Issues](https://github.com/OpenFlun/nodejs-mobile-gyp/issues)
+- 源码:[GitHub](https://github.com/AtFlun/nodejs-mobile-gyp)
+- 中国镜像:[gitee](https://gitee.com/AtFlun/nodejs-mobile-gyp)
+- 问题反馈:[Issues](https://github.com/AtFlun/nodejs-mobile-gyp/issues)
 - 上游:`nodejs-mobile-gyp` 与 `node-gyp`
 
 上游文档:
